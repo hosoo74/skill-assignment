@@ -1,0 +1,6 @@
+# 테스트로 만든 입력·산출물은 올리지 않는다
+input/
+output/
+
+# 개인 설정
+.claude/settings.local.json
